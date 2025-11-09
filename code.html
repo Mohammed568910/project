@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criativo Design Agency</title>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      background-position: right center;
+background-repeat: no-repeat;
+background-size: contain;
+    }
+
+    body {
+      background-color: #0c0c0c;
+      color: rgb(16, 211, 32);
+      line-height: 1.6;
+    }
+
+      
+    .topbar {
+  background-color: #111111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  margin-top: 38px; /* يساوي ارتفاع الشريط العلوي */
+}
+    .topbar-button {
+      background-color: #6acc40;
+      border: none;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 3px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+    .topbar-button:hover {
+      background-color: #58a936;
+    }
+    
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ==================== HEADER ال ================================= */
+    header {
+      background: #0f0f0f;
+      padding: 20px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1f1f1f;
+    }
+
+    header .logo {
+      font-size: 28px;
+      font-weight: 700;
+      color: #2ed3b7;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #2ed3b7;
+    }
+        /* ====================اند ====================== */
+
+
+
+    /* ==================== HERO ================================ */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 100px 80px;
+      background: linear-gradient(to right, #101010, #0a0a0a);
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero-text h4 {
+      color: #2ed3b7;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .hero-text h1 {
+      font-size: 50px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .hero-text h1 span {
+      color: #2ed3b7;
+    }
+
+    .hero-text p {
+      color: #ccc;
+      margin-bottom: 40px;
+      font-size: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #2ed3b7;
+      color: #000;
+      font-weight: 600;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #22a591;
+    }
+
+    .hero img {
+      width: 420px;
+      border-radius: 10px;
+    }
+
+    /* services  */
+    .services {
+      text-align: center;
+      padding: 100px 80px;
+      background: #0f0f0f;
+    }
+
+    .services h3 {
+      color: #2ed3b7;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .services h2 {
+      font-size: 35px;
+      font-weight: 800;
+      margin-bottom: 30px;
+    }
+
+    .services p {
+      color: #ccc;
+      max-width: 600px;
+      margin: 0 auto 50px;
+    }
+
+    .service-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .service-box {
+      background: #151515;
+      padding: 30px;
+      border-radius: 10px;
+      transition: 0.3s;
+      border: 1px solid transparent;
+    }
+
+    .service-box:hover {
+      border-color: #2ed3b7;
+      transform: translateY(-5px);
+    }
+
+    .service-box h4 {
+      color: #2ed3b7;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .service-box p {
+      color: #ccc;
+      font-size: 14px;
+    }
+
+    /* ==================== ABOUT SECTION ============================================================ */
+    .about {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 100px 80px;
+      background: #0a0a0a;
+      flex-wrap: wrap;
+    }
+
+    .about img {
+      width: 400px;
+      border-radius: 10px;
+    }
+
+    .about-text {
+      max-width: 550px;
+    }
+
+    .about-text h4 {
+      color: #2ed3b7;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .about-text h2 {
+      font-size: 35px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .about-text h2 span {
+      color: #2ed3b7;
+    }
+
+    .about-text p {
+      color: #ccc;
+      font-size: 15px;
+      margin-bottom: 30px;
+    }
+
+    /* ==================== FOOTER ==================== */
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #0f0f0f;
+      color: #888;
+      font-size: 14px;
+      border-top: 1px solid #1f1f1f;
+    }
+    /* ===== FOOTER ABOUT ============================================================= */
+.footer-about {
+  background: #0a0a0a;
+  padding: 80px 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #1f1f1f;
+}
+
+.footer-about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+.footer-about-img img {
+  width: 350px;
+  border-radius: 10px;
+}
+
+.footer-about-text {
+  max-width: 550px;
+}
+
+.footer-about-text h4 {
+  color: #2ed3b7;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.footer-about-text h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.footer-about-text h2 span {
+  color: #2ed3b7;
+}
+
+.footer-about-text p {
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.7;
+}
+/*  اند فوتر */
+
+/*  STAT SECTION */
+.stats {
+  background: linear-gradient(90deg, #0a0a0a, #101c18);
+  padding: 80px 0;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item h2 {
+  font-size: 48px;
+  color: #2ed3b7;
+  font-weight: 800;
+}
+
+.stat-item p {
+  color: #fff;
+  font-size: 16px;
+  margin-top: 10px;
+  letter-spacing: 1px;
+}
+
+/* اخر المشاريع lastest pro */
+.latest-project {
+  background: #0a0a0a;
+  padding: 100px 80px;
+  text-align: left;
+}
+
+.latest-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.latest-text {
+  max-width: 500px;
+}
+
+.latest-text h4 {
+  color: #2ed3b7;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.latest-text h2 {
+  font-size: 38px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.latest-text h2 span {
+  color: #2ed3b7;
+}
+
+.latest-text p {
+  color: #ccc;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.latest-text ul {
+  color: #ccc;
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.latest-images {
+  display: grid;
+  grid-template-columns: repeat(2, 250px);
+  gap: 20px;
+}
+
+.latest-images img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.latest-brands {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+}
+
+.latest-brands img {
+  width: 100px;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.latest-brands img:hover {
+  opacity: 1;
+}
+.brands-container {
+  background: linear-gradient(90deg, #0f171c 0%, #121a1f 100%); 
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 40px; 
+  padding: 20px 0; 
+}
+.brands-container img {
+  filter: brightness(0) invert(1); 
+  max-height: 40px; 
+  object-fit: contain;
+  cursor: pointer; 
+  transition: transform 0.3s ease;
+}
+.brands-container img:hover {
+  transform: scale(1.1); 
+} 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #0d0d0d;
+  color: #f5f5f5;
+  line-height: 1.8;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+/* الخبرات */
+.experience h3 {
+  color: #00ffaa;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.experience h1 {
+  font-size: 48px;
+  color: #fff;
+}
+
+.experience h1 span {
+  color: #00ffaa;
+}
+
+.experience p {
+  color: #aaa;
+  max-width: 600px;
+  margin-top: 15px;
+}
+
+/* Creative  */
+.creative {
+  background-color: #111;
+  text-align: right;
+}
+
+.creative h2 {
+  font-size: 32px;
+  color: #fff;
+}
+
+.creative p {
+  color: #aaa;
+  margin: 15px 0;
+  max-width: 600px;
+}
+
+.features {
+  list-style: none;
+  margin: 20px 0;
+  color: #00ffaa;
+}
+
+.videos {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.video-box {
+  position: relative;
+  width: 45%;
+  min-width: 280px;
+}
+
+.video-box img {
+  width: 100%;
+  border-radius: 10px;
+  filter: brightness(0.7);
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  color: #00ffaa;
+  opacity: 0.9;
+}
+
+/* Team فور web site */
+.team {
+  background: linear-gradient(to right, #0d0d0d 70%, #002f25 100%);
+  text-align: center;
+  
+  background: url("Bg-1.jpg") no-repeat right center;
+  background-size: cover;
+  background-attachment: fixed; 
+  color: #fff;
+  text-align: center;
+  position: relative;
+  
+}
+
+.text1  {
+  text-align: right;
+  color: #aaa;
+}
+ 
+
+.team::before {
+  
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7); 
+  z-index: 1;
+}
+
+.team * {
+  position: relative;
+  z-index: 2;
+}
+
+.team h3 {
+  color: #00ffaa;
+  font-size: 18px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.team h1 {
+  font-size: 36px;
+  color: #fff;
+}
+
+.team h1 span {
+  color: #f7f3f1;
+}
+
+.team p {
+  color: #aaa;
+  margin: 15px auto 40px;
+  max-width: 600px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat( 2 , 2fr  );
+  gap: 30px;
+  justify-content: center;
+}
+
+.member {
+  background: #373737;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+<!-- .member:hover {
+  background: #1e1f1f15;
+  transform: translateY(-5px);
+} -->
+
+.member img {
+  width: 30%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+ 
+} 
+
+.member h4 {
+  font-size: 18px;
+  color: #fff;
+}
+
+.member p {
+  color: #ebf8f4;
+  font-size: 14px;
+}
+/*============================================================- portfolio */
+.portfolio-section {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: 0 auto 80px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.portfolio-header .subtitle {
+  color: #33c1b9;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.portfolio-header h2 {
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+}
+
+.portfolio-header h2 strong {
+  color: #33c1b9;
+}
+
+.portfolio-header p {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #999;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* صور المشاريع*/
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  justify-items: center;
+}
+
+.portfolio-grid img {
+  width: 100%;
+  max-width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-grid img:hover {
+  transform: scale(1.05);
+}
+
+
+.testimonials {
+  position: relative;
+  width: 100%;
+  height: 100vh; 
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+  background-color: #0d0d0d;
+}
+
+
+.testimonials .bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;         
+  height: 100%;
+  background: url('adadad.jpg') center/cover no-repeat;
+  z-index: 1;
+}
+
+
+.testimonials .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); 
+  z-index: 2;
+}
+
+/* word*/
+.testimonials .content {
+  position: relative;
+  z-index: 3;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 100px 20px;
+}
+
+/* txt*/
+.section-subtitle {
+  color: #00ffc3;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.section-title span {
+  color: #00ffc3;
+}
+
+.section-desc {
+  color: #ccc;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+
+.quote {
+  font-style: italic;
+  font-size: 18px;
+  color: #bfbfbf;
+  border-left: 3px solid #00ffc3;
+  padding-left: 15px;
+  margin: 0 auto 20px;
+  text-align: left;
+  max-width: 600px;
+}
+
+.author {
+  color: #00ffc3;
+  font-weight: 600;
+  margin-bottom: 40px;
+  text-align: right;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.view-btn {
+  background: #00ffc3;
+  color: #0d0d0d;
+  border: none;
+  padding: 12px 28px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background: #00cfa3;
+}
+ body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1c1e24;
+            color: white;
+        }
+        
+        .blog-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-between;
+            grid-template-columns: auto-fill(minmax( 100,1fr) );
+
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            align-items: center;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        header h1 {
+            font-size: 3rem;
+            color: #4cb4a7;
+            letter-spacing: 2px;
+        }
+        .blog-section {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            grid-template-columns: auto-fill(minmax( 2,3fr));
+        }
+        .blog-item {
+            background-color: #252a34;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 32%;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .blog-item img {
+            width: 100%;
+            height: auto;
+        }
+        .blog-item .text {
+            padding: 20px;
+        }
+        .blog-item h3 {
+            font-size: 1.6rem;
+            color: #4cb4a7;
+        }
+        .blog-item p {
+            font-size: 1rem;
+            color: #e0e0e0;
+        }
+        
+        
+        
+        
+        footer {
+            background-color: #1c1e24;
+            padding: 40px 0;
+            margin-top: 40px;
+        }
+        footer .testimonials {
+            display: flex;
+            justify-content: space-between;
+        }
+        footer .contact-form {
+            background-color: #252a34;
+            padding: 20px;
+            border-radius: 10px;
+            width: 45%;
+        }
+        footer .contact-form input, footer .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #333;
+            color: white;
+        }
+        footer .contact-form button {
+            background-color: #4cb4a7;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        footer .contact-form button:hover {
+            background-color: #3a9e91;
+        }
+        footer .contact-info {
+            color: white;
+            width: 45%;
+        }
+        footer .contact-info p {
+            font-size: 1rem;
+        }
+         footer .testimonials {
+            display: flex;
+            justify-content: space-between;
+        }
+        footer .contact-form {
+            background-color: #252a34;
+            padding: 20px;
+            border-radius: 10px;
+            width: 45%;
+        }
+        footer .contact-form input, footer .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #333;
+            color: white;
+        }
+        footer .contact-form button {
+            background-color: #4cb4a7;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        footer .contact-form button:hover {
+            background-color: #3a9e91;
+        }
+        footer .contact-info {
+            color: white;
+            margin-top: 40px;
+            text-align: bottom;
+        }
+        footer .contact-info p {
+            font-size: 1rem;
+            margin: 5px 20px;
+            text-align: bottom;
+        }
+        body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: #b0f2c2;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(to bottom, #000, #021a11);
+  text-align: center;
+  padding: 40px 0;
+}
+
+.logo h1 {
+  color: #6df0c2;
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+.logo p {
+  color: #7ce0b9;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+}
+
+nav ul {
+  list-style: none;
+  margin-top: 25px;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #7ce0b9;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffffff;
+}
+
+/*  Footer  */
+footer {
+  background: linear-gradient(to top, #000, #021a11);
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 50px;
+}
+
+footer p {
+  color: #b4e7c2;
+  max-width: 600px;
+  margin: 0 auto 20px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.social-icons a {
+  color: #7ce0b9;
+  font-size: 1.2rem;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+}
+
+footer .copyright {
+  margin-top: 25px;
+  font-size: 0.8rem;
+  color: #8fd3af;
+}
+
+
+
+  </style>
+</head>
+
+<body>
+
+  <!--  :: HEADER :: -->
+  <header>
+    <br>
+      <div class="topbar">
+    <div class="logo">
+      <span>envato</span><span class="green">market</span>
+    </div>
+    <button class="buy-now-btn">Buy now</button>
+  </div>
+  <br>
+    <div class="logo">Criativo</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Pages</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO تكست -->
+  <section class="hero">
+    <div class="hero-text">
+      <h4>CREATIVE AGENCY</h4>
+      <h1>WE ARE <span>CREATIVE</span><br> DESIGN AGENCY</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vestibulum facilisis quam eget et blandit cursus.</p>
+      <a href="#" class="btn">ABOUT US</a>
+    </div>
+    <img src="portrait.png" alt="Creative Design">
+  </section>
+
+  <!-- SERVICES و ال -->
+  <section class="services">
+    <h3>OUR SERVICES</h3>
+    <h2>What We Do.</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vestibulum facilisis quam eget et blandit cursus. Donec eros sem.</p>
+
+    <div class="service-boxes">
+      <div class="service-box">
+        <img src="6-Brand-Identity.png" alt="brand identity">
+        <h4>Brand Identity</h4>
+        <p>We bring the right people together to challenge.</p>
+      </div>
+      <div class="service-box">
+        <img src="5-Web-Design.png" alt="web design" weight="40px">
+        <h4>Website Design</h4>
+        <p>We bring the right people together to challenge.</p>
+      </div>
+      <div class="service-box">
+        <img src="1-Ui-Ux.png" alt="ui ux">
+        <h4>UI & UX Design</h4>
+        <p>We bring the right people together to challenge.</p>
+      </div>
+      <div class="service-box">
+        <img src="4-Video-Marketing.png" alt="video marketing">
+        <h4>Video Marketing</h4>
+        <p>We bring the right people together to challenge.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--  ABOUT ال  -->
+  <section class="about">
+    <img src="Untitled-1.png" alt="About">
+    <div class="about-text">
+      <h4>ABOUT US</h4>
+      <h2>We Use <span>Creativity</span> to Get Our Clients.</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vestibulum facilisis quam eget et blandit cursus. Donec eros sem rhoncus eu pellentesque sit amet.</p>
+      <div>
+        <h4>✔ Clean Code</h4>
+        <h4>✔ Modern Design</h4>
+      </div>
+    </div>
+  </section>
+  <section class="stats">
+  <div class="stats-container">
+    <div class="stat-item">
+      <h2>150+</h2>
+      <p>Project Done</p>
+    </div>
+    <div class="stat-item">
+      <h2>75+</h2>
+      <p>Happy Customer</p>
+    </div>
+    <div class="stat-item">
+      <h2>20+</h2>
+      <p>Award Winning</p>
+    </div>
+    <div class="stat-item">
+      <h2>45+</h2>
+      <p>Team Members</p>
+    </div>
+  </div>
+</section>
+
+<!--  PROJECT SECTION  -->
+<section class="latest-project">
+  <div class="latest-container">
+    <div class="latest-text">
+      <h4>LATEST PROJECT</h4>
+      <h2>Our <span>Latest</span> Cases.</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum facilisis quam eget ex blandit cursus. 
+      Proin est magna, semper a. Donec eros sem, rhoncus eu pellentesque sit amet.</p>
+      <ul>
+        <li>Donec eros sem, rhoncus eu pellentesque sit amet.</li>
+        <li>Vestibulum facilisis quam eget ex blandit cursus.</li>
+      </ul>
+    </div>
+        
+    <br>
+    <div class="latest-images">
+      <img src="G9.jpg" alt="Project Image 1">
+      <img src="G1.jpg" alt="Project Image 2">
+      <img src="G4.jpg" alt="Project Image 3">
+      <img src="G5.jpg" alt="Project Image 3">
+    </div>
+    <br>
+  </div>
+
+  <
+</section>
+<div class="brands-container">
+  <img src="1-1.png" alt="Talk & Action">
+  <img src="1-2.png" alt="Ruby IT Solution">
+  <img src="1-3.png" alt="Sky Cloud">
+  <img src="1-5.png" alt="Walk Away">
+  <img src="1-6.png" alt="deePay">
+</div>
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Agency</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Section: Why Choose Us ليه  ==================================-->
+  <section class="experience">
+    <h3>Why Choose Us</h3>
+    <h1><span>30</span> Years <span>Experience</span></h1>
+    <p>
+      We have a professional team specialized in creative design and media production with over thirty years of experience.
+    </p>
+  </section>
+
+  <!--============================== Working in Creative Agency -->
+  <section class="creative">
+    <h2>Working in Creative Agency</h2>
+    <p>We provide innovative solutions in design, digital production, and visual advertising fields.</p>
+
+    <ul class="features">
+      <li>✅ 100% Happy Customers</li>
+      <li>✅ Experienced Team</li>
+    </ul>
+
+    <div class="videos">
+      <div class="video-box">
+        <img src="apelah.jpg" alt="Studio">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-box">
+        <img src="11.jpg" alt="Creative Work">
+        <div class="play-btn">▶</div>
+      </div>
+    </div>
+  </section>
+
+  <!--========================================= Our Team -->
+  <section class="team">
+    <h3>Our Team</h3>
+    <h1>Meet <span>Expert Team</span></h1>
+    <p>We have a group of creative professionals who combine experience and passion in their work.</p>
+
+    <div class="team-grid">
+      <div class="member">
+        <img src="T1.png" alt="Mike Washoski">
+        <h4>Mike Washoski</h4>
+        <p>Designer</p>
+                <p class="text 1">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit sunt laudantium magni. Aliquam rem nemo impedit reprehenderit at debitis officiis natus minima ab neque dolor ipsum iste, facere ullam reiciendis.</p>
+
+        <a href="https://www.facebook.com/YourPage" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/YourProfile" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/YourProfile" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="member">
+        <img src="T2.png" alt="Hanna Smith">
+        <h4>Hanna Smith</h4>
+        <p>Project Manager</p>
+                <p class="text 1">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit sunt laudantium magni. Aliquam rem nemo impedit reprehenderit at debitis officiis natus minima ab neque dolor ipsum iste, facere ullam reiciendis.</p>
+
+        <a href="https://www.facebook.com/YourPage" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/YourProfile" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/YourProfile" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="member">
+        <img src="T3.png" alt="Lexi Black">
+        <h4>Lexi Black</h4>
+        <p class="text 1">UX/UI Designer</p>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit sunt laudantium magni. Aliquam rem nemo impedit reprehenderit at debitis officiis natus minima ab neque dolor ipsum iste, facere ullam reiciendis.</p>
+
+        <a href="https://www.facebook.com/YourPage" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/YourProfile" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/YourProfile" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="member">
+        <img src="T4.png" alt="Kevin Widago">
+        <h4>Kevin Widago</h4>
+        <p>Web Developer</p>
+        <p class="text 1">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit sunt laudantium magni. Aliquam rem nemo impedit reprehenderit at debitis officiis natus minima ab neque dolor ipsum iste, facere ullam reiciendis.</p>
+        <div class="social">
+       <a href="https://www.facebook.com/YourPage" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/YourProfile" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/YourProfile" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+ 
+  </section>
+  <section class="portfolio-section">
+  <div class="portfolio-header">
+    <p class="subtitle">PORTFOLIO</p>
+    <h2>Latest <strong>Work.</strong></h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum facilisis quam eget ex blandit cursus. Proin est magna, semper a.</p>
+  </div>
+
+  <div class="portfolio-grid">
+    <img src="G1.jpg" alt="Portfolio Image 1" />
+    <img src="Untitled-1.png" alt="Portfolio Image 2" />
+    <img src="G3.jpg" alt="Portfolio Image 3" />
+    <img src="G5.jpg" alt="Portfolio Image 4" />
+    <img src="G4.jpg" alt="Portfolio Image 5" />
+    <img src="G6.jpg" alt="Portfolio Image 6" />
+    <img src="G7.jpg" alt="Portfolio Image 7" />
+    <img src="G8.jpg" alt="Portfolio Image 8" />
+    <img src="G2.jpg" alt="Portfolio Image 9" />
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="bg-image"></div>
+  <div class="overlay"></div>
+
+  <div class="content">
+    <p class="section-subtitle">TESTIMONIALS</p>
+    <h2 class="section-title">What <span>Client</span> Say.</h2>
+    <p class="section-desc">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum facilisis quam eget orci blandit euismod.
+    </p>
+
+    <blockquote class="quote">
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur et sapien nec leo fermentum laoreet."
+    </blockquote>
+
+    <div class="author">— Adam Smith</div>
+
+    <button class="view-btn">View All Testimonials</button>
+  </div>
+</section>
+<div class="container">
+    <header>
+        <h1>Our Latest <span style="color:#4cb4a7;">News</span>.</h1>
+    </header>
+
+    <section class="blog-section">
+        <div class="blog-item">
+            <img src="N1.jpg" alt="Blog Image 1">
+            <div class="text">
+                <h3>Consequatur Adipiscing Elit Curabitur Vel Ornare</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vel ornare odio, eget sagittis nisi.</p>
+                <div class="meta">
+                    <span>June 03, 2021</span>
+                    <span>Business</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-item">
+            <img src="N2.jpg" alt="Blog Image 2">
+            <div class="text">
+                <h3>Ut Sagittis Consectetur Ante Tincidunt</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vel ornare odio, eget sagittis nisi.</p>
+                <div class="meta">
+                    <span>June 03, 2021</span>
+                    <span>Business</span>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="blog-item">
+            <img src="N3.jpg" alt="Blog Image 3">
+            <div class="text">
+                <h3>In Hac Habitasse Platea Dictumst</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vel ornare odio, eget sagittis nisi.</p>
+                <div class="meta">
+                    <span>June 03, 2021</span>
+                    <span>Business</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="testimonials">
+            <div class="contact-form">
+                <h2>Get In <span style="color:#4cb4a7;">Touch</span>.</h2>
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message (optional)" rows="5"></textarea>
+                    <button type="submit">SEND MESSAGE</button>
+                </form>
+            </div>
+           <div class="contact-info">
+            <h3>Contact Info</h3>
+            <p>Office Address: 99th, Around St. Plu, City 28292, Riau Indonesia</p>
+            <p>Call Us: + (827) 123 - 456 - 7891</p>
+            <p>Email: info@evanayogastudio.com</p>
+        </div>
+        </div>
+         <div class="logo">
+      <h1>Criativo</h1>
+      <p>Creative Agency</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Pages</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Footer ================================== -->
+  <footer>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+    </div>
+    <p class="copyright">
+      Copyright © Criativo Creative Agency. All Rights Reserved By Rometheme.
+    </p>
+  </footer>
+    </footer>
+</div>
+ 
+
+
+  <!-- ======================== FOOTER ========"" the end ""=================== -->
+  <footer>
+    © 2025 Criativo Design Agency. All Rights Reserved.
+  </footer>
+ 
+</body>
+</html>
